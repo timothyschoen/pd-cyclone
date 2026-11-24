@@ -2004,10 +2004,8 @@ static void coll_dothread(t_coll *x, int create){
 }
 
 static void coll_threaded(t_coll *x, t_float f){
-    int th = f == 0 ? 0 : 1;
-    if(th != x->x_threaded)
-        coll_dothread(x, th);
-    x->x_threaded = th;
+    // The file i/o thread read and rebuilt the collection while Pd changed it too, so i/o stays on Pd's thread
+    (void)x, (void)f;
 }
 
 static void coll_free(t_coll *x){
