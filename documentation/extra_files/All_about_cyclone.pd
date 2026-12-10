@@ -70,8 +70,6 @@
 #X text 319 469 Signal Objects:;
 #X text 429 35 GUI objects:;
 #X obj 159 103 cyclone/rminus;
-#X obj 550 296 cyclone/comment 64 10 dejavu\ sans\ mono empty 0 0 0 0 0 255 255 255 0 0 comment;
-#X obj 493 96 cyclone/scope~ 130 130 256 3 128 -1 1 0 0 0 0 205 229 232 74 79 77 96 98 102 0 empty;
 #X obj 159 126 cyclone/rdiv;
 #X obj 208 294 cyclone/equals~;
 #X obj 208 318 cyclone/notequals~;
@@ -265,8 +263,6 @@
 #X obj 155 2628 cyclone/xnotein;
 #X obj 155 2653 cyclone/xnoteout;
 #X obj 155 2678 cyclone/zl len;
-#X text 538 267 [cyclone/comment]:;
-#X text 500 76 [cyclone/scope~]:;
 #X obj 67 103 !-;
 #X obj 67 126 !/;
 #X obj 68 150 %~;
@@ -304,8 +300,8 @@
 #X obj 69 365 cyclone/<=~;
 #X obj 69 391 cyclone/>~;
 #X obj 69 414 cyclone/>=~;
-#X connect 232 0 228 0;
-#X connect 236 0 234 0;
+#X connect 228 0 224 0;
+#X connect 232 0 230 0;
 #X restore 101 328 pd All_cyclone_Objects;
 #X text 65 39 - Cyclone is a set of Pure Data objects cloned from Max/MSP \, see https://github.com/porres/pd-cyclone, f 73;
 #X text 58 220 Here you find all objects available in Cyclone. You can turn the DSP on to check how much CPU load you have with all objects on and just test if they all work. The total number of objects in cyclone is 194 counting the cyclone bynary and six deprecated objects (so it's more like 187)., f 74;
