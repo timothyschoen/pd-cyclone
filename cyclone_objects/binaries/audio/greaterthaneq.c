@@ -60,7 +60,7 @@ static void *greaterthaneq_new(t_floatarg f)
     x->x_inlet = inlet_new((t_object *)x, (t_pd *)x, &s_signal, &s_signal);
     pd_float((t_pd *)x->x_inlet, f);
     outlet_new((t_object *)x, &s_signal);
-    pd_error(x, "[cyclone/greaterthaneq~] is deprecated, consider using vanilla's [>~] instead");
+    pd_error(x, "[cyclone/greaterthaneq~] is deprecated, consider using vanilla's [>=~] instead");
     return (x);
 }
 
